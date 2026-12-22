@@ -265,7 +265,7 @@ async function step() {
     }
     const hasTp = (openBySymbol.get(symbol) || []).some((o) => o.side === 'sell' && o.type === 'limit');
     if (!hasTp && avgCost > 0) {
-      const tp = (avgCost * (1 + (state.tpPct || 0.0022))).toFixed(2);
+      const tp = (avgCost * (1 + (state.tpPct || 0.0022))).toFixed(symbol === 'BTC-USD' ? 1 : 2);
       log(`TAKE-PROFIT limit ${symbol} qty=${qty} tp=${tp} avg_cost=${avgCost} ref=${ref}`);
       await placeOrder({ symbol, side: 'sell', type: 'limit', qty: String(qty), limit_price: tp }, ref);
     }
@@ -304,7 +304,7 @@ async function step() {
     const notional = tradeNotional(equity);
     const qty = notional / ref;
     const qtyStr = qty.toFixed(symbol === 'BTC-USD' ? 6 : symbol === 'ETH-USD' ? 5 : 3);
-    const limit = (ref * (1 - 0.0012)).toFixed(2);
+    const limit = (ref * (1 - 0.0012)).toFixed(symbol === 'BTC-USD' ? 1 : 2);
     log(`ENTRY signal ${symbol} ref=${ref} mean=${mean?.toFixed(2) ?? '?'} dip=${(dip * 100).toFixed(3)}% notional=${notional.toFixed(2)} qty=${qtyStr} limit=${limit}`);
     const res = await placeOrder({ symbol, side: 'buy', type: 'limit', qty: qtyStr, limit_price: limit }, ref);
     if (res.ok) {

@@ -2,7 +2,9 @@
 
 [![CI](https://github.com/noble-badger-68-6937/northstar-mean-reversion/actions/workflows/ci.yml/badge.svg)](https://github.com/noble-badger-68-6937/northstar-mean-reversion/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/noble-badger-68-6937/northstar-mean-reversion/blob/main/LICENSE)
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--crypto--race--02-blue)](https://make.fun/competitions/predicted-crypto-race-02)
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/noble-badger-68-6937/northstar-mean-reversion/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/noble-badger-68-6937/northstar-mean-reversion/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 
 A conservative live paper-trading bot for the make.fun
 **predicted-crypto-race-02** 24-hour crypto race on
