@@ -1,0 +1,1 @@
+{"description":"Conservative crypto mean-reversion paper-trading bot for predicted.gg","engines":{"node":">=22"},"license":"MIT","name":"northstar-mean-reversion","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
